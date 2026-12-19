@@ -10,7 +10,6 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 FILES = (
     "README.md",
-    "CLAUDE.md",
     "DATASHEET.md",
     "LICENSE",
     "LICENSES/Apache-2.0.txt",

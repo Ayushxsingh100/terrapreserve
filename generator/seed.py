@@ -5,7 +5,7 @@ from ``(master_seed, scenario_index)`` by hashing (SHA-256 → integer), so
 generating one scenario never depends on generating the others and two full
 runs produce byte-identical output.
 
-Standard library only.  No DAIL import (D0 gate 1, CLAUDE.md rule 5).
+Standard library only.  No DAIL import (D0 gate 1, ADR-010).
 """
 
 from __future__ import annotations

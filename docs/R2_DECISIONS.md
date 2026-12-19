@@ -15,7 +15,7 @@ Decisions for work package R2, the public release of TerraPreserve v1.0. Every d
 - **R2-03: what is not released.**
   - The private plan caches and the oracle's intermediate files.
   - The human-audit folder `audit/` (TP-V; no audit was performed; DAIL C-261).
-  - The raw source archives (CLAUDE.md rule 6).
+  - The raw source archives (repository no-archives policy).
 
   Status: Decided (authors, 24 Nov 2026)
 

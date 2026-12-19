@@ -153,7 +153,7 @@ class TestGeneratorIsCovered(unittest.TestCase):
 
 
 class TestAuditToolsAreCovered(unittest.TestCase):
-    """TP-V: the human-audit tools sit under the same independence check (CLAUDE.md rule 5)."""
+    """TP-V: the human-audit tools sit under the same independence check (D0 gate 1, ADR-010)."""
 
     def test_walk_reaches_both_audit_tools(self) -> None:
         walked = {f.resolve() for f in _walk(("*.py",))}
@@ -335,7 +335,7 @@ def committed_ground_truth_violations(root: Path) -> list[str]:
 
 
 class TestOracleIndependence(unittest.TestCase):
-    """D5-03 (DAIL ADR-010; CLAUDE.md rules 5 and 7)."""
+    """D5-03 (DAIL ADR-010; D0 gate 1)."""
 
     def test_oracle_imports_only_stdlib_and_itself(self) -> None:
         root = _root()

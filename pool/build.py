@@ -1,6 +1,6 @@
 """Entry point of the D3 pool builder: ``py -3.12 -m pool.build <command>``.
 
-Standard library and ``sources/*`` only; nothing here imports DAIL (D3-02, CLAUDE.md rule 5).
+Standard library and ``sources/*`` only; nothing here imports DAIL (D3-02, D0 gate 1).
 
     filter    E01 to E08 over every candidate; stages the survivors in the work directory
     lineage   lineages over the staged survivors (E10 is applied later, to hosts only)

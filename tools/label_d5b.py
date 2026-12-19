@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """D5b labelling run (Steps 5 and 6): plans, oracle evaluation, invariance, S0 gate, gt_class, Checkov, write.
 
-Labels come only from ``oracle/`` (CLAUDE.md rule 7); this tool runs Terraform through ``oracle.plan.Runner``
+Labels come only from ``oracle/`` (ADR-010); this tool runs Terraform through ``oracle.plan.Runner``
 (offline, D5-04), hands the plan JSON to ``oracle.evaluate`` and ``oracle.label``, and writes what they return.
 
 * ``--dry-run`` (Step 5): 10 dev scenarios chosen by a fixed rule (the lowest-numbered non-excluded scenario of each

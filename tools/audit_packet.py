@@ -18,7 +18,7 @@
 * checks the packet is blinded before it ends, and refuses to run when ``audit/v1`` already exists.
 
 It prints only the number of packets, the number of CSV rows, the SHA-256 of ``key.json`` and the path: no id, no
-class. Standard library only; no DAIL import (CLAUDE.md rule 5).
+class. Standard library only; no DAIL import (D0 gate 1, ADR-010).
 """
 
 from __future__ import annotations

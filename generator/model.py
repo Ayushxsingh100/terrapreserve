@@ -13,7 +13,7 @@ and whose value is a plain Python string (a literal) is rejected at
 construction time.  Credential-like attribute names must be wrapped in
 ``VarRef`` or another typed value.
 
-Standard library only.  No DAIL import (D0 gate 1, CLAUDE.md rule 5).
+Standard library only.  No DAIL import (D0 gate 1, ADR-010).
 """
 
 from __future__ import annotations

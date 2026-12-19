@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """TP-L1: oracle labels for the dev LLM candidates exported by DAIL (TPL-01 to TPL-06).
 
-Labels come only from ``oracle/`` (CLAUDE.md rule 7): Terraform runs through ``oracle.plan.Runner`` (offline,
+Labels come only from ``oracle/`` (ADR-010): Terraform runs through ``oracle.plan.Runner`` (offline,
 D5-04), the plan JSON goes to ``oracle.evaluate``, and the class is ``oracle.label.gt_class`` (D5-11) on the
 two-step results [S0, candidate]. ``oracle-1.0`` is used unchanged.
 

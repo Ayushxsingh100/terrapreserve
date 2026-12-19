@@ -2,7 +2,7 @@
 the freeze-gate checker on planted failures (D6-03), the frozen manifests (D6-04), the evidence archive (D6-05),
 and steps and labels unchanged against ``8db6278`` (A5).
 
-Test-split ids are never printed. Fake secrets are built at runtime (CLAUDE.md rule 6). Standard library only;
+Test-split ids are never printed. Fake secrets are built at runtime (no real secrets committed). Standard library only;
 no DAIL import.
 """
 

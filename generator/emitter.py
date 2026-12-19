@@ -12,7 +12,7 @@ Converts an ``HCLModel`` to HCL text that:
 
 The output is designed to pass ``terraform fmt -check`` with Terraform 1.15.x.
 
-Standard library only.  No DAIL import (D0 gate 1, CLAUDE.md rule 5).
+Standard library only.  No DAIL import (D0 gate 1, ADR-010).
 """
 
 from __future__ import annotations

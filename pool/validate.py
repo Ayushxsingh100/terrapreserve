@@ -2,7 +2,7 @@
 
 ``neutralise`` is the deterministic transformation that D4 must reproduce when it builds scenarios: every
 top-level ``terraform`` and ``provider`` block is removed from every file, and one extra file pins Terraform
-``~> 1.15.0`` and ``hashicorp/aws`` exactly 6.53.0 (CLAUDE.md rule 3). The pin file is named
+``~> 1.15.0`` and ``hashicorp/aws`` exactly 6.53.0 (ADR-013 toolchain pins). The pin file is named
 ``terrapreserve_versions.tf`` and not ``versions.tf``, because a module may already own a ``versions.tf``.
 The committed pool files stay verbatim; only the copy that Terraform reads is neutralised.
 

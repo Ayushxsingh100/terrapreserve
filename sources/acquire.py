@@ -6,7 +6,7 @@
 
 Standard library only. Raw archives and clones live in the external cache
 (``$TERRAPRESERVE_CACHE``, default ``~/.terrapreserve-cache``), never in the
-repository (CLAUDE.md rule 6). Only ``sources/manifest.json`` and
+repository (no raw archives committed). Only ``sources/manifest.json`` and
 ``sources/terragoat/files.sha256`` are written into the repository.
 
 Once ``sources/manifest.json`` exists, ``fetch`` re-acquires exactly what it

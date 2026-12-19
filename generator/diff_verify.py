@@ -15,7 +15,7 @@ The verifier is **structural**: it compares attribute values by re-parsing the
 emitted text with a lightweight token scan.  It does not evaluate HCL
 expressions.
 
-Standard library only.  No DAIL import (D0 gate 1, CLAUDE.md rule 5).
+Standard library only.  No DAIL import (D0 gate 1, ADR-010).
 """
 
 from __future__ import annotations

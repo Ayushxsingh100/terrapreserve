@@ -30,4 +30,4 @@ Ground-truth evaluation is deferred to the independent oracle in D5 (ADR-010); t
 
 ## Independence
 
-Per D0 gate 1 and `CLAUDE.md` rule 5, this package is completely independent of DAIL. It uses only Python standard library and in-repo sources (`sources/*`, `pool/*`). No DAIL modules or code are imported.
+Per D0 gate 1 and ADR-010, this package is completely independent of DAIL. It uses only Python standard library and in-repo sources (`sources/*`, `pool/*`). No DAIL modules or code are imported.

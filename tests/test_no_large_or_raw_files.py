@@ -1,4 +1,4 @@
-"""Large raw archives are never committed (CLAUDE.md rule 6)."""
+"""Large raw archives are never committed (repository no-archives policy)."""
 
 from __future__ import annotations
 

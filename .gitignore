@@ -17,7 +17,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# External caches and raw archives are never committed (see CLAUDE.md and
+# External caches and raw archives are never committed (see
 # sources/manifest.json, which records where they live).
 cache/
 _cache/
