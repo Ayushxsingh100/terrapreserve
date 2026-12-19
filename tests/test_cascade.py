@@ -6,7 +6,6 @@ that trigger two codes. Synthetic inputs only (a tar.gz and a SQLite database ar
 
 from __future__ import annotations
 
-import gzip
 import io
 import json
 import sqlite3

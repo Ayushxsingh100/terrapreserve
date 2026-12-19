@@ -28,8 +28,7 @@ sys.path.insert(0, str(REPO_ROOT / "sources"))
 sys.path.insert(0, str(REPO_ROOT / "pool"))
 sys.path.insert(0, str(REPO_ROOT / "generator"))
 
-from realworld import graft, real_diff_verify, screen, span_edit  # noqa: E402
-import writer  # noqa: E402
+from realworld import graft, real_diff_verify, screen  # noqa: E402
 
 
 def check_1_real_diff_verifier_dropped_row() -> None:

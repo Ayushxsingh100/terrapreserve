@@ -9,7 +9,6 @@ no DAIL import.
 from __future__ import annotations
 
 import collections
-import copy
 import hashlib
 import json
 import os

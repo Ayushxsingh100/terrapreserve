@@ -9,7 +9,6 @@ Standard library only.
 
 from __future__ import annotations
 
-import difflib
 import sys
 from pathlib import Path
 

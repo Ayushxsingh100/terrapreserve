@@ -20,7 +20,6 @@ Tests over EVERY generated scenario, both tiers:
 from __future__ import annotations
 
 import json
-import re
 import sys
 import unittest
 from pathlib import Path

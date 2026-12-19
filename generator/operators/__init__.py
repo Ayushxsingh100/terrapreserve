@@ -16,10 +16,7 @@ from typing import Any, Callable
 
 import emitter as _emitter
 from diff_verify import MutationRow
-from model import (
-    Block, CountIndex, EachKey, EachValue, HCLModel, MovedBlock,
-    RawExpr, Ref, Resource, SortedList, ToSet, VarRef,
-)
+from model import Block, HCLModel, Ref, Resource, SortedList
 
 
 @dataclass(frozen=True)

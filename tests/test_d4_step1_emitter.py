@@ -6,10 +6,7 @@ The emitter must produce text that passes ``terraform fmt -check`` (skip if Terr
 
 from __future__ import annotations
 
-import importlib
-import json
 import os
-import re
 import shutil
 import subprocess
 import sys

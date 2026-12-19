@@ -17,7 +17,6 @@ from __future__ import annotations
 import argparse
 import collections
 import concurrent.futures as cf
-import hashlib
 import json
 import os
 import shutil

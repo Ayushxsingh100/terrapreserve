@@ -12,7 +12,6 @@ import collections
 import csv
 import hashlib
 import json
-import os
 import random
 import shutil
 import subprocess

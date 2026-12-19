@@ -19,7 +19,7 @@ sys.path.insert(0, str(REPO_ROOT / "generator"))
 
 import emitter
 import hcl_lex
-from model import Block, CountIndex, HCLModel, RawExpr, Ref, Resource, VarRef
+from model import Block, HCLModel, Ref, Resource, VarRef
 
 
 class GraftClashError(Exception):

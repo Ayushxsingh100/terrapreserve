@@ -12,10 +12,8 @@ Standard library only.
 from __future__ import annotations
 
 import csv
-import difflib
 import json
 import os
-import random
 import shutil
 import sys
 from pathlib import Path

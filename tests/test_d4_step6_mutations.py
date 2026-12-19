@@ -14,7 +14,6 @@ Tests:
 from __future__ import annotations
 
 import json
-import os
 import sys
 import random
 import tempfile
@@ -27,7 +26,6 @@ sys.path.insert(0, str(REPO_ROOT / "pool"))
 sys.path.insert(0, str(REPO_ROOT / "generator"))
 
 import diff_verify as dv
-import emitter
 import model as m
 import templates
 import writer

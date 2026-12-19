@@ -16,7 +16,6 @@ sys.path.insert(0, str(REPO_ROOT / "pool"))
 sys.path.insert(0, str(REPO_ROOT / "generator"))
 
 import diff_verify as dv
-import model as m
 import templates
 import writer
 

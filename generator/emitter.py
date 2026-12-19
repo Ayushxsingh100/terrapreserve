@@ -20,9 +20,8 @@ from __future__ import annotations
 from typing import Any
 
 from model import (
-    Block, CountIndex, EachKey, EachValue, HCLModel, MovedBlock,
-    RawExpr, Ref, Resource, SortedList, ToSet, Variable, VarRef,
-    _TypedValue,
+    Block, CountIndex, EachKey, EachValue, HCLModel,
+    RawExpr, Ref, SortedList, ToSet, VarRef,
 )
 
 # The pin text, identical to validation/smoke/versions.tf

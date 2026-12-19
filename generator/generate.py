@@ -13,7 +13,6 @@ from __future__ import annotations
 import csv
 import json
 import os
-import random
 import shutil
 import sys
 from pathlib import Path
@@ -25,7 +24,6 @@ sys.path.insert(0, str(REPO_ROOT / "pool"))
 sys.path.insert(0, str(REPO_ROOT / "generator"))
 
 import diff_verify as dv
-import emitter
 import operators
 import seed
 import templates

@@ -13,10 +13,7 @@ Tests:
 
 from __future__ import annotations
 
-import difflib
 import json
-import os
-import random
 import tempfile
 import unittest
 from pathlib import Path

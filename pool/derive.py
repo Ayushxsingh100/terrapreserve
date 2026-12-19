@@ -13,7 +13,6 @@ import csv
 import hashlib
 import json
 import re
-import shutil
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -26,10 +25,7 @@ sys.path.insert(0, str(REPO_ROOT / "sources" / "terragoat"))
 sys.path.insert(0, str(REPO_ROOT / "pool"))
 
 import acquire
-import attribute_inventory
 import hcl_lex
-import licence
-import lineage
 import redact
 import refs
 import validate
